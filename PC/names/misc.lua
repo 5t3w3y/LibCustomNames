@@ -982,4 +982,4 @@ n["@Bradadona"] = n["@Tyreh"]
 n["@The_Joji"] = n["@OwnLight88"]
 n["@MiltinJoguin"] = {"Miltin", "|c3eecd6M|r|c64daadi|r|c8bc984l|r|cb2b75bt|r|cd8a532i|r|cff9309n|r"}
 n["@MikaMilka"] = {"MikaMilka", "|cFFFFFFM|r|cFFFEF5i|r|cFFF2C4k|r|cF5D98Aa|r|cEBC36FM|r|cDDA746i|r|cC88A2Cl|r|cAD6C19k|r|c92500Da|r"}
-n["@stewey.exe"] = {"Stewey", "|cFF55B8S|cFF1493t|cD946EFe|c9333EAw|cA855F7y|r"}
+n["@stewey.exe"] = {"STEWEY", "|cFF55B8S|cF43FAFT|cE02DAFE|cC026B8W|cA020C0E|c8338ECY|r"}
